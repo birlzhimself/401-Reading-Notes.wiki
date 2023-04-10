@@ -2,29 +2,29 @@
 
 Here are some reasons why a company should pursue SOC2 compliance:
 
-## Competitive Advantage: 
+## Competitive Advantage
 
 SOC2 compliance is becoming a standard for companies that handle sensitive customer data. Having SOC2 compliance can give your company a competitive edge over other companies that don't have it.
 
-# Customer Trust: SOC2 compliance can help build trust with your customers, especially if you handle sensitive customer data. SOC2 reports are an independent verification that your company has implemented adequate controls to protect customer data.
+Customer Trust: SOC2 compliance can help build trust with your customers, especially if you handle sensitive customer data. SOC2 reports are an independent verification that your company has implemented adequate controls to protect customer data.
 
-# Risk Management: SOC2 compliance can help your company identify and mitigate risks associated with the security, availability, processing, integrity, and confidentiality of customer data.
+Risk Management: SOC2 compliance can help your company identify and mitigate risks associated with the security, availability, processing, integrity, and confidentiality of customer data.
 
-## The five SOC2 Trust Principles are:
+## The five SOC2 Trust Principles are
 
-# Security: The system is protected against unauthorized access, both physical and logical.
+Security: The system is protected against unauthorized access, both physical and logical.
 
-# Availability: The system is available for operation and use as committed or agreed.
+Availability: The system is available for operation and use as committed or agreed.
 
-# Processing Integrity: System processing is complete, accurate, timely, and authorized.
+Processing Integrity: System processing is complete, accurate, timely, and authorized.
 
-# Confidentiality: Information that is designated as confidential is protected as committed or agreed.
+Confidentiality: Information that is designated as confidential is protected as committed or agreed.
 
-# Privacy: Personal information is collected, used, retained, disclosed, and disposed of in accordance with the organization's privacy notice.
+Privacy: Personal information is collected, used, retained, disclosed, and disposed of in accordance with the organization's privacy notice.
 
 # The SOC2 pyramid consists of three levels:
 
-## Policies and Procedures: 
+Policies and Procedures: 
 
 This is the foundation of the SOC2 pyramid. It includes the policies and procedures that the company has in place to ensure that they are meeting the Trust Principles.
 
