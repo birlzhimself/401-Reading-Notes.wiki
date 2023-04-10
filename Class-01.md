@@ -1,4 +1,4 @@
-# Class 01
+# Strategic Policy Development
 
 Here are some reasons why a company should pursue SOC2 compliance:
 
