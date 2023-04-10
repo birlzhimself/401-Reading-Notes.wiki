@@ -1,38 +1,40 @@
 # Strategic Policy Development
 
-Here are some reasons why a company should pursue SOC2 compliance:
+To convince a future company to pursue SOC2 compliance, I would highlight the benefits of SOC2 certification. SOC2 certification demonstrates to customers and partners that the company has established strong controls and processes to protect their sensitive data. It also helps the company stand out in a competitive market and can lead to increased trust and credibility among stakeholders. In addition, SOC2 compliance can help mitigate the risk of data breaches and other security incidents, which can have significant financial and reputational consequences.
 
-## Competitive Advantage
+## The five SOC2 Trust Principles are:
 
-SOC2 compliance is becoming a standard for companies that handle sensitive customer data. Having SOC2 compliance can give your company a competitive edge over other companies that don't have it.
+### Security: 
+The system is protected against unauthorized access, both physical and logical.
 
-Customer Trust: SOC2 compliance can help build trust with your customers, especially if you handle sensitive customer data. SOC2 reports are an independent verification that your company has implemented adequate controls to protect customer data.
+### Availability: 
+The system is available for operation and use as agreed upon with customers.
 
-Risk Management: SOC2 compliance can help your company identify and mitigate risks associated with the security, availability, processing, integrity, and confidentiality of customer data.
+### Processing integrity: 
+System processing is complete, accurate, timely, and authorized.
 
-## The five SOC2 Trust Principles are
+### Confidentiality: 
+Information designated as confidential is protected as committed or agreed upon with customers.
 
-Security: The system is protected against unauthorized access, both physical and logical.
+### Privacy: 
+Personal information is collected, used, retained, disclosed, and disposed of in accordance with the organization's privacy notice and criteria set forth in the Trust Services Criteria.
 
-Availability: The system is available for operation and use as committed or agreed.
+![image](https://user-images.githubusercontent.com/122793759/231020044-140ffb6c-7d48-4740-a753-18f111c759fa.png)
 
-Processing Integrity: System processing is complete, accurate, timely, and authorized.
+## To explain the three levels of the SOC2 pyramid, I would use the following analogy:
 
-Confidentiality: Information that is designated as confidential is protected as committed or agreed.
+### Level 1: 
 
-Privacy: Personal information is collected, used, retained, disclosed, and disposed of in accordance with the organization's privacy notice.
+The company has built a strong foundation of security controls and processes, similar to the base of a pyramid. These controls provide a solid base for the company to build upon, and help ensure that the company is protected against basic security threats.
 
-# The SOC2 pyramid consists of three levels:
+### Level 2: 
 
-Policies and Procedures: 
+As the company grows and becomes more complex, additional controls and processes are needed to protect against more advanced threats. This is similar to the middle section of a pyramid, where additional layers are added to provide additional support and strength.
 
-This is the foundation of the SOC2 pyramid. It includes the policies and procedures that the company has in place to ensure that they are meeting the Trust Principles.
+### Level 3: 
 
-Design and Operating Effectiveness: This level assesses whether the company's controls are designed effectively and are operating as intended.
+At the top of the pyramid, the company has achieved the highest level of SOC2 compliance. This means that the company has implemented advanced controls and processes to protect against the most sophisticated threats, and has demonstrated a high level of commitment to security and data protection. This is similar to the top of a pyramid, where the apex is the smallest and most critical point, but also the strongest and most visible.
 
-Testing and Auditing: This level involves testing the controls to ensure that they are effective and audited by an independent third party.
-
-An analogy to explain the SOC2 pyramid could be a house. The policies and procedures are the foundation of the house, and just like a house needs a solid foundation, a company needs a solid foundation of policies and procedures. The design and operating effectiveness is like the framework of the house. It ensures that the controls are designed correctly and operating as intended. Finally, testing and auditing are like the inspections done by an independent third party to ensure that the house is safe and up to code.
 
 ### Links provided:
 
