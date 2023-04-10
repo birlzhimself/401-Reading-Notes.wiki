@@ -35,6 +35,7 @@ As the company grows and becomes more complex, additional controls and processes
 
 At the top of the pyramid, the company has achieved the highest level of SOC2 compliance. This means that the company has implemented advanced controls and processes to protect against the most sophisticated threats, and has demonstrated a high level of commitment to security and data protection. This is similar to the top of a pyramid, where the apex is the smallest and most critical point, but also the strongest and most visible.
 
+![image](https://user-images.githubusercontent.com/122793759/231020546-6b54c332-d694-4905-9844-150c4ba6a879.png)
 
 ### Links provided:
 
