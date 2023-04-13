@@ -1,15 +1,26 @@
-AWS, or Amazon Web Services, is a cloud computing platform that provides a variety of services to customers. Think of it like a toolbox with different tools, each designed to perform a specific task. However, AWS is not just a single tool - it's a collection of tools that work together to help customers build and manage their own applications and services.
+### Explain the levels of abstraction in AWS to someone without a technical background.
 
-When we talk about levels of abstraction in AWS, we're referring to the different layers or levels at which customers can interact with and use these tools. The idea is that the higher up the abstraction level, the easier it is for customers to use the services without needing to know all the technical details behind how they work. Here are some examples:
+AWS is a cloud computing platform that allows businesses to use various computing resources (such as servers and databases) without having to manage the physical infrastructure themselves. AWS offers multiple levels of abstraction, which means that users can interact with the platform at different levels of complexity.
 
-Infrastructure as a Service (IaaS): This is the lowest level of abstraction in AWS. At this level, customers have direct access to the underlying hardware and can manage it as if it were physical hardware. They can create virtual machines, storage, and networking resources, among other things.
+At the lowest level of abstraction, users have access to the physical hardware, such as servers and storage devices. This is the most complex level and requires the most technical expertise.
 
-Platform as a Service (PaaS): At this level, customers don't need to worry about managing the underlying hardware or operating system. They can focus on building and deploying their own applications. AWS Elastic Beanstalk and AWS Heroku are examples of PaaS.
+The next level of abstraction is the virtualization layer, where users have access to virtual machines that can run various operating systems and software. This layer provides more abstraction than physical hardware, making it easier to manage and scale infrastructure.
 
-Software as a Service (SaaS): This is the highest level of abstraction in AWS. At this level, customers don't need to manage anything at all. They simply use a web-based application that is hosted and maintained by AWS. Examples of SaaS include Salesforce and Office 365.
+The next level up is the container layer, which provides a lightweight way to package and deploy applications. Containers allow users to isolate their applications from the underlying infrastructure and run them consistently across different environments.
 
-Now, let's talk about container abstraction. Containers are a way of packaging software so that it can run consistently across different environments. When we talk about container abstraction in AWS, we're referring to the different layers of abstraction involved in running containers on the platform.
+Finally, at the highest level of abstraction, users have access to serverless computing. This means that users don't have to worry about provisioning or managing servers; instead, they can write and deploy code that runs on a fully managed infrastructure provided by AWS.
 
-The control plane is responsible for managing and orchestrating the containers. It's like the conductor of an orchestra, ensuring that all the different parts are working together seamlessly. The data plane is responsible for actually running the containers and processing the data. It's like the musicians in the orchestra, playing their instruments to create the final performance.
+### What are the control plane and data plane responsible for in container abstraction?
 
-AWS Lambda is a service that falls under the Function as a Service (FaaS) category. It's a serverless compute service that allows customers to run code without needing to provision or manage servers. Lambda is a highly abstracted service that takes care of all the infrastructure details for customers, allowing them to focus on writing code. In fact, Lambda is often referred to as "serverless" because customers don't need to worry about servers at all. Instead, they simply upload their code to Lambda, and the service takes care of running it. This level of abstraction makes Lambda a popular choice for running small, single-purpose functions, like image resizing or sending notifications.
+Now, let's talk about the control plane and data plane in container abstraction. In container orchestration, the control plane is responsible for managing the overall state of the cluster, while the data plane is responsible for handling network traffic and routing requests to the appropriate containers.
+
+### Where does AWS Lambda fall in the layers of abstraction and what makes it so special?
+
+AWS Lambda is an example of serverless computing, which falls at the highest level of abstraction. It allows users to write and deploy code without having to worry about managing servers, operating systems, or infrastructure. With AWS Lambda, users only pay for the compute time their code actually uses, rather than having to pay for servers running 24/7.
+
+Conclusion, Just as grapes go through a process of crushing, fermentation, and aging to become wine, AWS services go through a process of abstraction to become higher-level services. At each stage, the wine (or service) becomes more refined and complex. Similarly, at each level of abstraction in AWS, the service becomes more refined and complex, providing more specific functionality and simplifying the development process.
+
+## Links Provided:
+
+### Reading 
+[AWS Architecture Blog - Compute Abstractions on AWS: A Visual Story](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)
