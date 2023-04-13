@@ -1,3 +1,7 @@
+### Why this matters
+
+As we study cloud computing in this module, understanding the levels of abstraction in AWS is crucial. The use of cloud computing has become increasingly popular for organizations to scale and manage their infrastructure efficiently. AWS offers a range of compute services that abstract the underlying infrastructure, making it easier for developers to focus on their applications' functionality without worrying about the infrastructure's management. This blog post provides a visual story of the different compute abstractions on AWS, enabling us to better understand how we can leverage these services to build and deploy our applications.
+
 ### Explain the levels of abstraction in AWS to someone without a technical background.
 
 AWS is a cloud computing platform that allows businesses to use various computing resources (such as servers and databases) without having to manage the physical infrastructure themselves. AWS offers multiple levels of abstraction, which means that users can interact with the platform at different levels of complexity.
