@@ -1,0 +1,15 @@
+AWS, or Amazon Web Services, is a cloud computing platform that provides a variety of services to customers. Think of it like a toolbox with different tools, each designed to perform a specific task. However, AWS is not just a single tool - it's a collection of tools that work together to help customers build and manage their own applications and services.
+
+When we talk about levels of abstraction in AWS, we're referring to the different layers or levels at which customers can interact with and use these tools. The idea is that the higher up the abstraction level, the easier it is for customers to use the services without needing to know all the technical details behind how they work. Here are some examples:
+
+Infrastructure as a Service (IaaS): This is the lowest level of abstraction in AWS. At this level, customers have direct access to the underlying hardware and can manage it as if it were physical hardware. They can create virtual machines, storage, and networking resources, among other things.
+
+Platform as a Service (PaaS): At this level, customers don't need to worry about managing the underlying hardware or operating system. They can focus on building and deploying their own applications. AWS Elastic Beanstalk and AWS Heroku are examples of PaaS.
+
+Software as a Service (SaaS): This is the highest level of abstraction in AWS. At this level, customers don't need to manage anything at all. They simply use a web-based application that is hosted and maintained by AWS. Examples of SaaS include Salesforce and Office 365.
+
+Now, let's talk about container abstraction. Containers are a way of packaging software so that it can run consistently across different environments. When we talk about container abstraction in AWS, we're referring to the different layers of abstraction involved in running containers on the platform.
+
+The control plane is responsible for managing and orchestrating the containers. It's like the conductor of an orchestra, ensuring that all the different parts are working together seamlessly. The data plane is responsible for actually running the containers and processing the data. It's like the musicians in the orchestra, playing their instruments to create the final performance.
+
+AWS Lambda is a service that falls under the Function as a Service (FaaS) category. It's a serverless compute service that allows customers to run code without needing to provision or manage servers. Lambda is a highly abstracted service that takes care of all the infrastructure details for customers, allowing them to focus on writing code. In fact, Lambda is often referred to as "serverless" because customers don't need to worry about servers at all. Instead, they simply upload their code to Lambda, and the service takes care of running it. This level of abstraction makes Lambda a popular choice for running small, single-purpose functions, like image resizing or sending notifications.
