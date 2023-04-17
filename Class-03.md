@@ -25,6 +25,8 @@ Risk Monitoring and Review: The final stage involves monitoring and reviewing th
 Sources:
 
 [Security and Risk Management](https://resources.infosecinstitute.com/certification/security-risk-management/)
+
 [How to Become a Security Auditor](https://www.cybersecurityeducation.org/careers/security-auditor/)
+
 [How to use Cyber Security Evaluation Tool (CSET®) to assess Cyber Risk](https://www.youtube.com/watch?v=1PVC-fwnxp4&ab_channel=UniversityofDayton)
 
