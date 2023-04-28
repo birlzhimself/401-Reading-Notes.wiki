@@ -2,7 +2,11 @@
 
 From day-to-day computer use, data can be either "at rest" or "in transit".
 
-Data at rest refers to data that is stored on a device, such as a hard drive, USB drive, or in the cloud. Examples of data at rest might include documents, spreadsheets, photos, or other files that are saved on your computer.
+Data at rest refers to data that is stored on a device, such as a hard drive, USB drive, or in the cloud. Examples of data at rest include:
+
+* Documents
+* Spreadsheets
+* Photos, or other files that are saved on your computer.
 
 On the other hand, data in transit refers to data that is moving from one location to another, such as when you send an email, make an online purchase, or use a messaging app. Examples of data in transit might include login credentials, credit card numbers, or other sensitive information that is transmitted over the internet.
 
