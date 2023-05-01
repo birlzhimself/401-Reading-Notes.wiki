@@ -9,3 +9,7 @@ To convince an organization about the importance of implementing a DLP solution,
 2) Detecting and preventing insider threats: DLP can also detect and prevent insider threats by monitoring employee activity and detecting when someone is attempting to access, copy, or transfer sensitive information without authorization. For example, if an employee attempts to download a large amount of confidential data onto a USB drive, the DLP solution can block the action and alert security personnel.
 
 3) Ensuring regulatory compliance: DLP can help ensure that the organization is compliant with industry-specific regulations and data protection laws. For example, if an organization is required to encrypt certain types of data, the DLP solution can monitor for non-compliant data and block access to it until it is properly encrypted.
+
+### Resources
+
+[What is Data Loss Prevention (DLP)?](https://digitalguardian.com/blog/what-data-loss-prevention-dlp-definition-data-loss-prevention)
