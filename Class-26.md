@@ -2,12 +2,15 @@
 
 As a Cyber Threat Analyst, my role is to protect computer systems and networks from cyber threats. I investigate and analyze potential threats, vulnerabilities, and attacks to identify risks and develop strategies to mitigate them. It's like being a detective for cybersecurity. I work closely with a team to monitor and analyze data, investigate suspicious activities, and recommend security measures to ensure the safety of the systems we are responsible for.
 
+## Explain what makes PowerShell such an effective attack vector.
 
 PowerShell is a scripting language and command-line shell developed by Microsoft. It provides a powerful and flexible environment for managing and automating tasks in Windows operating systems. Unfortunately, its versatility also makes it an effective attack vector for cybercriminals. Here's why:
 
 Powerful Capabilities: PowerShell has extensive access to system functions and APIs, allowing attackers to execute commands, interact with the operating system, and perform various malicious activities. It provides a convenient way to manipulate systems and networks, making it an attractive tool for attackers.
 
 Obfuscation and Evasion: PowerShell scripts can be obfuscated, meaning they can be intentionally disguised to evade detection by security measures. Attackers can encrypt or encode their scripts to make them difficult to analyze by traditional security solutions. This makes it challenging for defenders to detect and block malicious PowerShell activity.
+
+## What are two things you can do to mitigate attacks that leverage PowerShell?
 
 To mitigate attacks that leverage PowerShell, here are two important steps:
 
