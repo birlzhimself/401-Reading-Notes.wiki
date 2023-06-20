@@ -1,6 +1,12 @@
+## What is one of the major advantages of PowerShell Empire?
+
 One of the major advantages of PowerShell Empire is its ability to provide a post-exploitation framework in PowerShell, which allows adversaries to maintain persistence, exfiltrate data, and execute various commands on compromised systems. It offers a comprehensive set of tools and modules that facilitate the exploitation and control of targeted environments.
 
+## What are some of the APT groups that have been known to use PS Empire and into which step of the Cyber Kill Chain does the use of PS Empire fall?
+
 Several Advanced Persistent Threat (APT) groups have been known to use PowerShell Empire as part of their operations. These groups include APT29 (also known as Cozy Bear), APT32 (also known as OceanLotus), APT33 (also known as Elfin), APT34 (also known as OilRig), APT41, and others. The use of PowerShell Empire typically falls under the "Command and Control" phase of the Cyber Kill Chain, where the attackers establish a connection with compromised systems and gain control over them.
+
+## What are the four main components needed to pull off an attack using PS Empire?
 
 To carry out an attack using PowerShell Empire, four main components are generally required:
 
