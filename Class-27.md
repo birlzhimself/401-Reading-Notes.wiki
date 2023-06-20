@@ -13,3 +13,4 @@ Agent: Once the stager is executed on the target system, it establishes a connec
 Modules: PowerShell Empire provides a wide range of modules that offer various functionalities for post-exploitation. These modules can be loaded and executed on the compromised systems, enabling activities such as privilege escalation, lateral movement, data exfiltration, and persistence.
 
 By combining these components, PowerShell Empire provides a powerful platform for attackers to conduct post-exploitation operations and maintain control over compromised environments.
+
