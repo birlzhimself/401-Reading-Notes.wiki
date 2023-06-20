@@ -19,3 +19,9 @@ Whitelisting and Execution Policies: Implementing strict execution policies can 
 Monitoring and Behavioral Analysis: It's crucial to monitor PowerShell activity within the network. Security tools and solutions can be deployed to capture and analyze PowerShell commands and scripts. By monitoring for suspicious or abnormal behavior, such as the use of certain keywords or unusual network connections, potential threats can be detected and investigated promptly. Behavioral analysis helps identify malicious PowerShell activity that may indicate an ongoing attack.
 
 These steps, along with regular security updates, user awareness training, and strong access controls, contribute to a comprehensive defense against attacks leveraging PowerShell.
+
+## Source
+
+[Cyber Threat Analyst: Key Job Skills and Expected Salary](https://www.toolbox.com/security/vulnerability-management/articles/cyber-threat-analyst-key-jobs-and-salary/)
+
+[Tracking, Detecting, and Thwarting PowerShell-based Malware and Attacks](https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/tracking-detecting-and-thwarting-powershell-based-malware-and-attacks)
