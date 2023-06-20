@@ -14,3 +14,7 @@ Modules: PowerShell Empire provides a wide range of modules that offer various f
 
 By combining these components, PowerShell Empire provides a powerful platform for attackers to conduct post-exploitation operations and maintain control over compromised environments.
 
+## Source
+
+[PowerShell Empire No Longer Maintained](https://www.bleepingcomputer.com/news/security/powershell-empire-framework-is-no-longer-maintained/)
+
