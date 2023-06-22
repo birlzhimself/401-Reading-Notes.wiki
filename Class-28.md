@@ -1,15 +1,10 @@
 ## Explain some specifics of why a hacker might want to clear log files to a family member. Do not use the example from the article.
 
-Imagine you have a family member who is curious about cybersecurity and wants to understand why hackers would want to clear log files. One possible explanation is that log files contain valuable information about a hacker's activities. These files record events, such as system activities, user actions, network connections, and more. By analyzing log files, security teams can gain insights into potential vulnerabilities and detect any suspicious or unauthorized activities.
+In summary, clearing log files for hackers can be compared to a mischievous sibling trying to hide their cookie theft. They want to remove any evidence of their actions, avoid detection, and prevent forensic analysis. This can be done through manual deletion, using malicious scripts or tools, or exploiting vulnerabilities in the system.
 
-Hackers may want to clear log files for several reasons:
+The process of covering tracks involves reconnaissance, gaining unauthorized access, manipulating log files, employing evasion techniques, and finally cleaning up and exiting the compromised system.
 
-Covering their tracks: When conducting unauthorized activities, hackers want to remain undetected. By clearing log files, they erase any evidence of their presence or actions, making it difficult for system administrators or security teams to trace their activities back to them.
-
-Avoiding detection: Log files can trigger alerts or warnings when certain events or patterns are detected. By clearing log files, hackers remove these indicators, reducing the chances of their activities being flagged as suspicious or raising any red flags.
-
-Preventing forensic analysis: If an organization experiences a security breach or suspicious activity, forensic analysts may examine log files to investigate the incident. By deleting or tampering with log files, hackers hinder or impede the forensic investigation, making it harder to identify the extent of the breach and the methods used.
-
+However, it's important to note that these actions are illegal and unethical. Understanding these concepts using the cookie jar analogy helps illustrate the intentions and methods employed by hackers, but it is crucial to prioritize cybersecurity and protect systems and data from potential threats.
 ## What are three methods by which you can clear logs in a Windows system?
 
 Now, let's discuss three methods by which log files can be cleared in a Windows system:
