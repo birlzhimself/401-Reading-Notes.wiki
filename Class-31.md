@@ -1,3 +1,7 @@
+
+![image](https://github.com/birlzhimself/401-Reading-Notes/assets/122793759/b7b81513-ff39-41d8-a78f-e4d8f973bf2d)
+
+
 ## What is the main goal of Threat Hunting and how is it different from traditional threat monitoring?
 
 The main goal of Threat Hunting is to proactively search for and identify cyber threats that may be lurking undetected in a network. It goes beyond traditional threat monitoring, which primarily relies on automated systems and alerts to detect known threats. Threat Hunting involves actively searching for indicators of compromise (IOCs) and patterns of malicious behavior that may indicate the presence of advanced or persistent threats that have evaded traditional security measures. The aim is to identify and mitigate threats before they cause significant damage or loss.
