@@ -17,3 +17,9 @@ Regular Expression-based Rules: Regular expression-based rules use powerful patt
 ## How are YARA rules similar to how Anti-Virus programs detect malicious software?
 
 YARA rules and Anti-Virus programs share similarities in how they detect malicious software. Both utilize pattern matching techniques to identify specific characteristics or behaviors associated with malware. They analyze files, strings, or other indicators to determine if they match known patterns or signatures of malicious software. However, YARA rules provide greater flexibility and customization options compared to traditional Anti-Virus programs, allowing security professionals to create and tailor rules based on their specific environment or security requirements. YARA rules can complement or even replace the signatures database of Anti-Virus programs, offering a more proactive and adaptable approach to detecting and classifying malicious software.
+
+### Source
+
+[What Are YARA Rules?](https://archerint.com/what-are-yara-rules/)
+
+[Threat Hunting using YARA](https://www.geeksforgeeks.org/threat-hunting-using-yara/)
