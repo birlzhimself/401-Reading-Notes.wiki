@@ -24,4 +24,6 @@ A mnemonic to remember these six steps is "C-SDCBC" which stands for Collection,
 
 When tasked with analyzing a new malware sample, the first type of analysis I would conduct is Static Analysis. By examining the malware's code and structure without executing it, I can quickly gain initial insights into its potential behavior and purpose. This step helps in identifying any obvious indicators of compromise, such as suspicious file names, embedded strings, or known malicious patterns. Static analysis is a safe and efficient way to gather valuable information before moving on to more resource-intensive dynamic analysis.
 
-Source:
+## Source:
+
+[What is Malware Analysis?](https://www.toolbox.com/security/data-security/articles/what-is-malware-analysis-definition-types-stages-best-practices/)
