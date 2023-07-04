@@ -23,3 +23,7 @@ Collaboration and knowledge sharing: Promote the idea of cross-team collaboratio
 ## Your organization has a fully functioning SOC but not active Threat Hunting. How would you advocate for your security organization to start Threat Hunting activities?
 
 By presenting these points and demonstrating the potential benefits of implementing threat hunting activities, this builds a strong case for any security organization to start incorporating threat hunting into its existing security practices.
+
+## Source
+
+[What Is Threat Hunting and Why Is It so Important? – Video Blog](https://www.activecountermeasures.com/what-is-threat-hunting-and-why-is-it-so-important-video-blog/)
